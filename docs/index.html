@@ -7,12 +7,12 @@
 @media(max-width:850px){.hero,.cards,.split{grid-template-columns:1fr;gap:26px}.hero,section{padding:40px 0}.demo{padding:24px}.sheet{padding:20px}.lead{font-size:18px}nav{gap:15px}header{height:72px}nav a:first-child{display:none}.cards{gap:12px}.actions{margin-top:22px}.brand{font-size:21px}footer{gap:14px}}
 @media(max-width:510px){nav a:nth-child(2){display:none}.demo{padding:17px}.sheet{padding:16px;margin:18px 0}.amount{font-size:32px}output{font-size:26px}.mini,small{font-size:11px}h1{font-size:clamp(43px,12vw,59px)}header{gap:6px}nav{font-size:14px;gap:10px}}
 </style>
-<header><a class="brand" href="#"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#123b32"/><path d="M7 12h10m-5-5v10m7 4h10m-10 6h10" stroke="#c6f581" stroke-width="3" stroke-linecap="round"/></svg>CalcFlow</a><nav><a href="#features">Features</a><a href="#install">Android</a><a href="#help">Help</a><a href="https://github.com/pritam37060/CalcFlow">GitHub</a></nav></header>
-<main><section class="hero"><div><div class="mini">Android · 3.0.0 preview</div>
+<header><a class="brand" href="#"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#123b32"/><path d="M7 12h10m-5-5v10m7 4h10m-10 6h10" stroke="#c6f581" stroke-width="3" stroke-linecap="round"/></svg>CalcFlow</a><nav><a href="#features">Features</a><a href="#install">Install</a><a href="#help">Help</a><a href="https://github.com/pritam37060/CalcFlow">GitHub</a></nav></header>
+<main><section class="hero"><div><div class="mini">Android · 3.0.0 · Debug build</div>
 <h1>Do the math.<br><span>Keep the work.</span></h1>
 <p class="lead">From a quick GST check to a whole worksheet, CalcFlow keeps your calculations together so you can pick up where you left off.</p>
-<div class="actions"><span class="cta" role="status">Download coming soon</span><a href="#base">Try the GST demo</a></div>
-<p class="meta">Planned for Android 8.0+ · Free for personal use</p></div>
+<div class="actions"><a class="cta" href="https://github.com/pritam37060/CalcFlow/releases/download/v3.0.0-debug/CalcFlow-3.0.0-Android-debug.apk">Download APK <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg></a><a href="#install">How to install</a></div>
+<p class="meta">Android 8.0+ · 16.03 MiB · ARM and x86 · <a href="https://github.com/pritam37060/CalcFlow/releases/download/v3.0.0-debug/SHA256SUMS.txt">SHA-256</a></p><p class="meta" style="margin-top:8px">Debugging is enabled. Avoid sensitive data. Back up your work before switching to a build signed with a different key.</p></div>
 <div class="demo"><div class="line"><small>Try a GST calculation</small><small>INR</small></div>
 <div class="sheet"><label for="base">Price before tax</label><div class="amount">₹ <input id="base" type="number" step=".01" min="0" max="999999999" value="2500" inputmode="decimal"></div>
 <div id="rate">GST rate</div><div class="rates" role="group" aria-labelledby="rate"><button aria-pressed="false">5%</button><button aria-pressed="false">12%</button><button aria-pressed="true">18%</button><button aria-pressed="false">28%</button></div>
@@ -22,15 +22,15 @@
 <article><strong>18%</strong><h3>Check a price</h3><p>Work out a discount, add GST to a price or find the tax already included in a total.</p></article>
 <article><strong>m²</strong><h3>Use everyday words</h3><p>Try “convert 1200 sq ft to sq m” or “2 crore + 5 lakh”. Switch to scientific tools for more complex expressions.</p></article>
 <article><strong>PDF</strong><h3>Keep a worksheet</h3><p>Revisit your history, group calculations by project and export a worksheet as a PDF for later.</p></article></div></section>
-<section class="split" id="install"><div><div class="mini">Compatibility</div><h2>Coming to Android</h2><p>CalcFlow 3.0.0 is in preparation. The preview build targets devices running Android 8.0 (API 26) or newer and includes ARM and x86 libraries for both 32-bit and 64-bit devices.</p></div>
-<div><h3>Get notified at launch</h3><p>Open <a href="https://github.com/pritam37060/CalcFlow">CalcFlow on GitHub</a> and select <b>Watch → Custom → Releases</b>. We’ll post the signed APK, its checksum and installation steps here when it’s ready.</p></div></section>
-
+<section class="split" id="install"><div><div class="mini">Compatibility</div><h2>Install on Android</h2><p>Android 8.0 (API 26) or newer. The APK includes arm64-v8a, armeabi-v7a, x86 and x86_64 libraries.</p><h3>Version 3.0.0</h3><p>First release on this GitHub hub. Includes worksheets, scientific calculations and currency conversion with manual or fetched rates.</p><p><a href="https://github.com/pritam37060/CalcFlow/releases/tag/v3.0.0-debug">Release notes</a></p></div>
+<div><ol><li><a href="https://github.com/pritam37060/CalcFlow/releases/download/v3.0.0-debug/CalcFlow-3.0.0-Android-debug.apk">Download CalcFlow 3.0.0</a> on your Android device. Check the filename and <a href="https://github.com/pritam37060/CalcFlow/releases/download/v3.0.0-debug/SHA256SUMS.txt">checksum</a> against the release.</li><li>Open the APK from Downloads. If Android asks, allow installs from the app opening it only if you trust the download.</li><li>Tap <b>Install</b>, then <b>Open</b>. Turn off any temporary installation permission afterward.</li></ol>
+<a href="https://github.com/pritam37060/CalcFlow/blob/main/INSTALL.md">Full instructions and troubleshooting</a></div></section>
 <section class="split" id="help"><div><div class="mini">Support</div><h2>Need a hand?</h2><a href="https://github.com/pritam37060/CalcFlow/issues/new/choose">Report a bug or request a feature</a></div><div>
-<details><summary>Can I install the app today?</summary><p>No public APK is available yet. You can try the GST example on this page without installing anything.</p></details>
+<details><summary>How do I update?</summary><p>Back up your worksheets first. Open the newer APK from <a href="https://github.com/pritam37060/CalcFlow/releases">GitHub Releases</a> and choose Update. A testing build may use a different signing key. See the installation guide before removing it.</p></details>
 <details><summary>Can I use my own exchange rate?</summary><p>Yes. Enter a manual rate in Currency Converter or use Fetch ECB Rate for an online lookup through Frankfurter.</p></details>
-<details><summary>Can I download the code from GitHub?</summary><p>The repository contains the website and support information. The Android app source code is private.</p></details>
-<details><summary>What does it cost?</summary><p>CalcFlow is free for personal use. The app is proprietary. Please share this page instead of redistributing the APK.</p></details></div></section></main>
-<footer><b>CalcFlow for Android</b><a href="https://github.com/pritam37060/CalcFlow/blob/main/PRIVACY.md">Privacy</a><a href="https://github.com/pritam37060/CalcFlow/blob/main/TERMS.md">Terms</a><a href="#features">Features</a></footer>
+<details><summary>What if Android blocks installation?</summary><p>Check Android version, available storage and the file checksum. Keep device protections enabled. If the problem continues, share the error message without personal data in a bug report.</p></details>
+<details><summary>What does it cost?</summary><p>CalcFlow is free for personal use. The app is proprietary. Please share the release link instead of redistributing the APK.</p></details></div></section></main>
+<footer><b>CalcFlow for Android</b><a href="https://github.com/pritam37060/CalcFlow/blob/main/PRIVACY.md">Privacy</a><a href="https://github.com/pritam37060/CalcFlow/blob/main/TERMS.md">Terms</a><a href="https://github.com/pritam37060/CalcFlow/releases">All releases</a></footer>
 <script>
 const el=id=>document.getElementById(id), base=el('base'),buttons=document.querySelectorAll('button');
 let rate=18;

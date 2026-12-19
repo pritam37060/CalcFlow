@@ -1,6 +1,6 @@
 # CalcFlow 3.0.0 privacy information
 
-This describes the development build. We will review the production version before distribution.
+**CalcFlow 3.0.0 debug build.** Debugging is enabled and the APK uses an Android Debug certificate. Avoid entering sensitive information. Back up your work before switching to a build with a different signing key.
 
 ## Calculations and files
 
