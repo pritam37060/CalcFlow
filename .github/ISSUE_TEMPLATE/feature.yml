@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an improvement to CalcFlow.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: "This request will be public. Remove personal information from screenshots and logs. Use example data only."
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and what makes it difficult today.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would help?
+      description: Include a sample input and result if relevant.
+    validations:
+      required: true

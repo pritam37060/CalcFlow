@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CalcFlow — Calculator & worksheets for Android</title>
+<meta name="description" content="Calculate GST, convert units and keep your working in worksheets with CalcFlow for Android.">
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:20px}body{margin:0;background:#faf9f3;color:#152f2a;font:17px/1.55 Arial,sans-serif}main,header,footer{width:min(1140px,90%);margin:auto}header,nav,footer,.brand,.line,.actions{display:flex;align-items:center;justify-content:space-between;gap:24px}header{height:90px;border-bottom:1px solid #ced6ca}a{color:inherit;text-underline-offset:4px}nav a,.brand,.cta{text-decoration:none;font-weight:600}nav,footer{font-size:15px}.brand{gap:10px;font-size:24px;letter-spacing:-1px}svg{display:block}section{padding:62px 0;border-bottom:1px solid #cdd5c8}.hero{display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:5%;padding:78px 0}.mini,small{font: bold 12px/1.5 monospace;letter-spacing:1.4px;text-transform:uppercase}.mini{color:#256954}h1,h2,h3,p{margin:0}h1{font-size:clamp(55px,6.3vw,86px);letter-spacing:-.075em;line-height:.99;margin:22px 0}h1 span{color:#207357}p,li{color:#445851}p{max-width:57ch}.lead{font-size:20px;max-width:445px}.actions{justify-content:flex-start;margin:32px 0 14px;font-size:15px;flex-wrap:wrap;gap:16px}.cta{background:#153d33;color:white;border-radius:14px;padding:16px 22px;display:inline-flex;align-items:center;gap:14px;font-size:17px}.cta:hover{background:#226149}.meta{font-size:14px}.demo{background-color:#123b32;background-image:radial-gradient(#376155 1px, transparent 1px);background-size:17px 17px;border-radius:32px;padding:36px;color:#fff}.demo>.line{color:#daf99b}.sheet{background:#fffef8;color:#153d33;box-shadow:0 12px 22px #061d1740;border-radius:18px;padding:26px;margin:28px 0 21px}.sheet label{display:block;color:#506359;font-size:15px}.amount{display:flex;align-items:center;font-size:40px;border-bottom:2px solid #90ac9a;gap:9px;margin:6px 0 19px}input{width:100%;min-width:0;background:none;border:none;font:inherit;color:inherit;letter-spacing:-1.8px}.rates{display:flex;gap:7px;margin-top:8px}button{cursor:pointer;font:600 16px Arial;border:0;padding:12px 0;flex:1;border-radius:10px;background:#edf0e8;color:inherit}button[aria-pressed=true]{background:#c6f581}button:hover{outline:2px solid #67a785}.summary{border-top:1px dashed #afbaa9;margin-top:24px;padding-top:15px}.line{gap:6px;flex-wrap:wrap}.summary .line:last-child{margin-top:6px;font-weight:bold}output{font-size:32px;letter-spacing:-1.3px;overflow-wrap:anywhere}.demo p{color:#dcf1e5;font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}article{background:#e8efe5;border-radius:20px;padding:28px}article:nth-child(2){background:#fae7d4}article:last-child{background:#e1edfa}article strong{font:600 28px monospace}h2{font-size:clamp(34px,4vw,50px);letter-spacing:-.055em;line-height:1.1;margin:12px 0 18px}h3{letter-spacing:-.035em;font-size:23px;margin:23px 0 8px}.split{display:grid;grid-template-columns:2fr 3fr;gap:6%}ol{margin:0;padding-left:23px}li{margin-bottom:14px}details{border-top:1px solid #ced6ca;padding:16px 0}summary{font-weight:600;cursor:pointer}details p{margin-top:10px}footer{padding:30px 0;flex-wrap:wrap}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #e88739}
+@media(max-width:850px){.hero,.cards,.split{grid-template-columns:1fr;gap:26px}.hero,section{padding:40px 0}.demo{padding:24px}.sheet{padding:20px}.lead{font-size:18px}nav{gap:15px}header{height:72px}nav a:first-child{display:none}.cards{gap:12px}.actions{margin-top:22px}.brand{font-size:21px}footer{gap:14px}}
+@media(max-width:510px){nav a:nth-child(2){display:none}.demo{padding:17px}.sheet{padding:16px;margin:18px 0}.amount{font-size:32px}output{font-size:26px}.mini,small{font-size:11px}h1{font-size:clamp(43px,12vw,59px)}header{gap:6px}nav{font-size:14px;gap:10px}}
+</style>
+<header><a class="brand" href="#"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#123b32"/><path d="M7 12h10m-5-5v10m7 4h10m-10 6h10" stroke="#c6f581" stroke-width="3" stroke-linecap="round"/></svg>CalcFlow</a><nav><a href="#features">Features</a><a href="#install">Android</a><a href="#help">Help</a><a href="https://github.com/pritam37060/CalcFlow">GitHub</a></nav></header>
+<main><section class="hero"><div><div class="mini">Android · 3.0.0 preview</div>
+<h1>Do the math.<br><span>Keep the work.</span></h1>
+<p class="lead">From a quick GST check to a whole worksheet, CalcFlow keeps your calculations together so you can pick up where you left off.</p>
+<div class="actions"><span class="cta" role="status">Download coming soon</span><a href="#base">Try the GST demo</a></div>
+<p class="meta">Planned for Android 8.0+ · Free for personal use</p></div>
+<div class="demo"><div class="line"><small>Try a GST calculation</small><small>INR</small></div>
+<div class="sheet"><label for="base">Price before tax</label><div class="amount">₹ <input id="base" type="number" step=".01" min="0" max="999999999" value="2500" inputmode="decimal"></div>
+<div id="rate">GST rate</div><div class="rates" role="group" aria-labelledby="rate"><button aria-pressed="false">5%</button><button aria-pressed="false">12%</button><button aria-pressed="true">18%</button><button aria-pressed="false">28%</button></div>
+<div class="summary" aria-live="polite"><div class="line"><span>GST added</span><span id="tax">₹450.00</span></div><div class="line">Total <output id="total">₹2,950.00</output></div></div></div>
+<p>Interactive web example · Choose a sample rate or edit the price. Your input stays on this page.</p></div></section>
+<section id="features"><div class="mini">Inside CalcFlow</div><h2>More than a final number</h2><div class="cards">
+<article><strong>18%</strong><h3>Check a price</h3><p>Work out a discount, add GST to a price or find the tax already included in a total.</p></article>
+<article><strong>m²</strong><h3>Use everyday words</h3><p>Try “convert 1200 sq ft to sq m” or “2 crore + 5 lakh”. Switch to scientific tools for more complex expressions.</p></article>
+<article><strong>PDF</strong><h3>Keep a worksheet</h3><p>Revisit your history, group calculations by project and export a worksheet as a PDF for later.</p></article></div></section>
+<section class="split" id="install"><div><div class="mini">Compatibility</div><h2>Coming to Android</h2><p>CalcFlow 3.0.0 is in preparation. The preview build targets devices running Android 8.0 (API 26) or newer and includes ARM and x86 libraries for both 32-bit and 64-bit devices.</p></div>
+<div><h3>Get notified at launch</h3><p>Open <a href="https://github.com/pritam37060/CalcFlow">CalcFlow on GitHub</a> and select <b>Watch → Custom → Releases</b>. We’ll post the signed APK, its checksum and installation steps here when it’s ready.</p></div></section>
+
+<section class="split" id="help"><div><div class="mini">Support</div><h2>Need a hand?</h2><a href="https://github.com/pritam37060/CalcFlow/issues/new/choose">Report a bug or request a feature</a></div><div>
+<details><summary>Can I install the app today?</summary><p>No public APK is available yet. You can try the GST example on this page without installing anything.</p></details>
+<details><summary>Can I use my own exchange rate?</summary><p>Yes. Enter a manual rate in Currency Converter or use Fetch ECB Rate for an online lookup through Frankfurter.</p></details>
+<details><summary>Can I download the code from GitHub?</summary><p>The repository contains the website and support information. The Android app source code is private.</p></details>
+<details><summary>What does it cost?</summary><p>CalcFlow is free for personal use. The app is proprietary. Please share this page instead of redistributing the APK.</p></details></div></section></main>
+<footer><b>CalcFlow for Android</b><a href="https://github.com/pritam37060/CalcFlow/blob/main/PRIVACY.md">Privacy</a><a href="https://github.com/pritam37060/CalcFlow/blob/main/TERMS.md">Terms</a><a href="#features">Features</a></footer>
+<script>
+const el=id=>document.getElementById(id), base=el('base'),buttons=document.querySelectorAll('button');
+let rate=18;
+const money=p=>(p/100).toLocaleString('en-IN',{style:'currency',currency:'INR'});
+function render(){
+ const n=base.valueAsNumber,ok=Number.isFinite(n)&&base.validity.valid,c=Math.round(n*100),t=Math.round(c*rate/100);
+ el('tax').textContent=ok?money(t):'—';el('total').textContent=ok?money(c+t):'Enter a valid price';
+}
+buttons.forEach(b=>b.onclick=()=>{rate=parseInt(b.textContent);buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()});
+base.oninput=render;render();
+</script></html>
